@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Haseeb Ahmed — Flutter Developer</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%23080c10'/><text y='72' x='50' text-anchor='middle' font-size='62' font-family='Arial' font-weight='bold' fill='%2300d4ff'>H</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%23080c10'/><text y='72' x='50' text-anchor='middle' font-size='62' font-family='Arial' font-weight='bold' fill='%233d9bff'>H</text></svg>">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -15,9 +15,10 @@
     --bg3: #111820;
     --surface: #141c26;
     --border: rgba(255,255,255,0.07);
-    --accent: #00d4ff;
-    --accent2: #0099cc;
-    --accent-glow: rgba(0, 212, 255, 0.15);
+    --accent: #3d9bff;
+    --accent2: #1a73d1;
+    --accent-glow: rgba(61, 155, 255, 0.14);
+    --royal: #0a5cb4;
     --text: #e8edf2;
     --text-muted: #7a8a9a;
     --text-dim: #4a5a6a;
@@ -105,8 +106,8 @@
     position: absolute;
     inset: 0;
     background:
-      radial-gradient(ellipse 60% 50% at 70% 50%, rgba(0, 212, 255, 0.06) 0%, transparent 70%),
-      radial-gradient(ellipse 40% 60% at 20% 80%, rgba(0, 153, 204, 0.04) 0%, transparent 60%);
+      radial-gradient(ellipse 60% 50% at 70% 50%, rgba(61, 155, 255, 0.06) 0%, transparent 70%),
+      radial-gradient(ellipse 40% 60% at 20% 80%, rgba(10, 92, 180, 0.04) 0%, transparent 60%);
   }
 
   .hero-grid {
@@ -129,8 +130,8 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    background: rgba(0, 212, 255, 0.08);
-    border: 1px solid rgba(0, 212, 255, 0.2);
+    background: rgba(61, 155, 255, 0.08);
+    border: 1px solid rgba(61, 155, 255, 0.2);
     border-radius: 100px;
     padding: 6px 16px;
     font-size: 12px;
@@ -222,7 +223,7 @@
   }
 
   .btn-primary:hover::before { opacity: 0.1; }
-  .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 8px 32px rgba(0, 212, 255, 0.3); }
+  .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 8px 32px rgba(61, 155, 255, 0.3); }
 
   .btn-secondary {
     display: inline-flex;
@@ -241,7 +242,7 @@
   }
 
   .btn-secondary:hover {
-    border-color: rgba(0, 212, 255, 0.3);
+    border-color: rgba(61, 155, 255, 0.3);
     color: var(--accent);
     background: var(--accent-glow);
   }
@@ -369,7 +370,7 @@
   }
 
   .about-card:hover {
-    border-color: rgba(0, 212, 255, 0.2);
+    border-color: rgba(61, 155, 255, 0.2);
     transform: translateY(-2px);
   }
 
@@ -410,9 +411,9 @@
   }
 
   .project-card:hover {
-    border-color: rgba(0, 212, 255, 0.25);
+    border-color: rgba(61, 155, 255, 0.25);
     transform: translateY(-4px);
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(0, 212, 255, 0.1);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(61, 155, 255, 0.1);
   }
 
   .project-card.featured {
@@ -454,8 +455,6 @@
   }
 
   /* Project color schemes */
-  .pv-invoice { background: linear-gradient(135deg, #0d1117 0%, #111c2a 100%); }
-  .pv-invoice .project-visual-inner::before { background: radial-gradient(ellipse at center, rgba(0, 212, 255, 0.12) 0%, transparent 70%); }
 
   .pv-mental { background: linear-gradient(135deg, #0d1117 0%, #1a1128 100%); }
   .pv-mental .project-visual-inner::before { background: radial-gradient(ellipse at center, rgba(130, 80, 255, 0.12) 0%, transparent 70%); }
@@ -463,8 +462,6 @@
   .pv-food { background: linear-gradient(135deg, #0d1117 0%, #1a1510 100%); }
   .pv-food .project-visual-inner::before { background: radial-gradient(ellipse at center, rgba(255, 140, 0, 0.12) 0%, transparent 70%); }
 
-  .pv-accounting { background: linear-gradient(135deg, #0d1117 0%, #0d1a14 100%); }
-  .pv-accounting .project-visual-inner::before { background: radial-gradient(ellipse at center, rgba(0, 200, 100, 0.12) 0%, transparent 70%); }
 
   .pv-timer { background: linear-gradient(135deg, #0d1117 0%, #1a1010 100%); }
   .pv-timer .project-visual-inner::before { background: radial-gradient(ellipse at center, rgba(255, 80, 80, 0.12) 0%, transparent 70%); }
@@ -491,8 +488,8 @@
     letter-spacing: 0.5px;
     padding: 4px 10px;
     border-radius: 100px;
-    background: rgba(0, 212, 255, 0.08);
-    border: 1px solid rgba(0, 212, 255, 0.15);
+    background: rgba(61, 155, 255, 0.08);
+    border: 1px solid rgba(61, 155, 255, 0.15);
     color: var(--accent);
   }
 
@@ -532,14 +529,14 @@
     color: var(--accent);
     text-decoration: none;
     padding: 8px 16px;
-    border: 1px solid rgba(0, 212, 255, 0.2);
+    border: 1px solid rgba(61, 155, 255, 0.2);
     border-radius: 6px;
     transition: all 0.2s;
-    background: rgba(0, 212, 255, 0.05);
+    background: rgba(61, 155, 255, 0.05);
   }
 
   .project-link:hover {
-    background: rgba(0, 212, 255, 0.12);
+    background: rgba(61, 155, 255, 0.12);
     border-color: var(--accent);
   }
 
@@ -584,7 +581,7 @@
     transition: border-color 0.2s;
   }
 
-  .stack-category:hover { border-color: rgba(0, 212, 255, 0.2); }
+  .stack-category:hover { border-color: rgba(61, 155, 255, 0.2); }
 
   .stack-cat-label {
     font-size: 11px;
@@ -646,7 +643,7 @@
   }
 
   .contact-link:hover {
-    border-color: rgba(0, 212, 255, 0.25);
+    border-color: rgba(61, 155, 255, 0.25);
     background: var(--surface);
     transform: translateX(4px);
   }
@@ -655,8 +652,8 @@
     width: 40px;
     height: 40px;
     border-radius: 8px;
-    background: rgba(0, 212, 255, 0.08);
-    border: 1px solid rgba(0, 212, 255, 0.15);
+    background: rgba(61, 155, 255, 0.08);
+    border: 1px solid rgba(61, 155, 255, 0.15);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -740,6 +737,30 @@
     footer { padding: 24px; flex-direction: column; gap: 8px; text-align: center; }
     .divider { margin: 0 24px; }
   }
+
+  /* Royal-blue polish pass */
+  body { letter-spacing: 0.1px; }
+  section { padding-left: max(48px, calc((100vw - 1200px)/2)); padding-right: max(48px, calc((100vw - 1200px)/2)); }
+  .hero { padding-left: max(48px, calc((100vw - 1200px)/2)); }
+  .hero-stats { right: max(48px, calc((100vw - 1200px)/2)); }
+  nav { padding-left: max(48px, calc((100vw - 1200px)/2)); padding-right: max(48px, calc((100vw - 1200px)/2)); }
+  .hero-desc { max-width: 560px; }
+  .btn-primary { background: linear-gradient(135deg, #1a73d1, var(--royal)); color: #fff; border-radius: 10px; box-shadow: 0 8px 28px rgba(10,92,180,0.35); }
+  .btn-primary:hover { box-shadow: 0 12px 36px rgba(10,92,180,0.45); }
+  .btn-secondary { border-radius: 10px; }
+  .project-card, .about-card, .stack-category, .contact-link { border-radius: 18px; }
+  .project-card { box-shadow: 0 4px 24px rgba(0,0,0,0.25); }
+  .project-card.featured { border-color: rgba(61,155,255,0.35); box-shadow: 0 16px 48px rgba(10,92,180,0.22); }
+  .project-visual img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+  .pv-proof { background: linear-gradient(135deg, #0d1117 0%, #0a2a4d 100%); }
+  .pv-driver { background: linear-gradient(135deg, #0d1117 0%, #0a2a4d 100%); }
+  .pv-driver .project-visual-inner::before { background: radial-gradient(ellipse at center, rgba(61,155,255,0.16) 0%, transparent 70%); }
+  .tag { background: rgba(61,155,255,0.10); }
+  .stat-num { font-size: 30px; }
+  .honest-note { font-size: 12.5px; color: var(--text-dim); margin-top: -12px; margin-bottom: 24px; }
+  @media (max-width: 768px) {
+    section, .hero, nav { padding-left: 24px; padding-right: 24px; }
+  }
 </style>
 </head>
 <body>
@@ -760,14 +781,14 @@
   <div class="hero-bg"></div>
   <div class="hero-grid"></div>
   <div class="hero-content">
-    <div class="hero-tag">Available for remote work</div>
+    <div class="hero-tag">Available for remote contract work</div>
     <h1>
       Flutter<br>
       <span class="line2">Developer</span><br>
       <span class="accent">& Builder</span>
     </h1>
     <p class="hero-desc">
-      I build production-grade cross-platform apps for Android, iOS and Windows — with clean architecture, real backends, and UIs that feel premium.
+      I fix, maintain and build features for Flutter apps — Firebase, Riverpod, offline-first. Mobile, web and Windows. Based in Rawalpindi, Pakistan (UTC+5), available for part-time remote contract work.
     </p>
     <div class="hero-cta">
       <a href="#projects" class="btn-primary">View My Work →</a>
@@ -776,16 +797,16 @@
   </div>
   <div class="hero-stats">
     <div class="stat">
-      <div class="stat-num">1.5<span>+</span></div>
-      <div class="stat-label">Years Experience</div>
+      <div class="stat-num">3</div>
+      <div class="stat-label">Platforms — Mobile, Web &amp; Windows</div>
     </div>
     <div class="stat">
-      <div class="stat-num">5<span>+</span></div>
-      <div class="stat-label">Apps Shipped</div>
+      <div class="stat-num">UTC<span>+5</span></div>
+      <div class="stat-label">Rawalpindi, Pakistan — Remote</div>
     </div>
     <div class="stat">
-      <div class="stat-num">3<span>+</span></div>
-      <div class="stat-label">Platforms</div>
+      <div class="stat-num">Part<span>-time</span></div>
+      <div class="stat-label">Contract Work Available</div>
     </div>
   </div>
 </section>
@@ -797,9 +818,9 @@
   <div class="section-label">About Me</div>
   <div class="about-grid">
     <div class="about-text reveal">
-      <h2 class="section-title">Building apps that<br>actually ship.</h2>
+      <h2 class="section-title">Fixing &amp; building<br>Flutter apps that work.</h2>
       <p>I'm <strong>Haseeb Ahmed</strong>, a Flutter developer from Rawalpindi, Pakistan. I've been building cross-platform mobile and desktop applications professionally for over a year — starting as an intern and growing into full production responsibilities.</p>
-      <p>I don't just build UIs. I architect complete apps — from <strong>Firebase backends</strong> and real-time data flows to <strong>payment integrations</strong> and <strong>local-first storage</strong> with Hive. I care about code that's readable, scalable, and fast.</p>
+      <p>I don't just build UIs. I build complete apps — from <strong>Firebase backends</strong> and real-time data flows to <strong>local-first storage</strong> with Hive. I care about code that's readable, scalable, and fast.</p>
       <p>Currently pursuing a BS in Software Engineering at Virtual University of Pakistan while working full-time — which means I move fast, learn faster, and never stop building.</p>
     </div>
     <div class="about-cards reveal">
@@ -819,9 +840,9 @@
         <p>Real-time data, auth, FCM push notifications, cloud storage.</p>
       </div>
       <div class="about-card">
-        <div class="about-card-icon">💳</div>
-        <h4>Payment Integration</h4>
-        <p>Stripe payment flows built into production app environments.</p>
+        <div class="about-card-icon">💾</div>
+        <h4>Offline-First Apps</h4>
+        <p>Local-first storage with Hive, sync when the connection returns. Built for apps that must work without signal.</p>
       </div>
     </div>
   </div>
@@ -833,28 +854,48 @@
 <section id="projects">
   <div class="section-label">Selected Work</div>
   <h2 class="section-title reveal">Things I've built.</h2>
-  <p class="section-sub reveal">Production apps, personal projects, and everything in between.</p>
+  <p class="section-sub reveal">A working proof project, production job work, and open-source builds.</p>
 
   <div class="projects-grid">
 
-    <!-- Invoice App — Featured -->
+    <!-- Proof #1 — Featured -->
     <div class="project-card featured reveal">
-      <div class="project-visual pv-invoice">
-        <div class="project-visual-inner">🧾</div>
+      <div class="project-visual pv-proof">
+        <img src="assets/app_digest_top.png" alt="App Review and Crash Digest dashboard showing ranked app issues" loading="lazy">
       </div>
       <div class="project-info">
         <div class="project-tags">
           <span class="tag">Flutter</span>
           <span class="tag">Riverpod</span>
-          <span class="tag">Hive</span>
-          <span class="tag alt">PDF Export</span>
-          <span class="tag alt">Open Source</span>
+          <span class="tag">Dart Backend</span>
+          <span class="tag alt">SQLite</span>
         </div>
-        <h3>Invoice Management App</h3>
-        <p>A full-featured invoice management app built with production-level architecture. Create, manage and export invoices as PDFs. Built with feature-based clean architecture, Riverpod state management and Hive for local persistence. This is my most complete public project.</p>
+        <h3>App Review &amp; Crash Digest</h3>
+        <p>Turns an app's public store reviews into one clean daily report: top issues ranked by severity, the reviews behind each one, and what to fix first. Built with a Dart backend and modern Riverpod. Demo runs on real public reviews; crash data connects in a client version.</p>
+        <p class="honest-note">Own project. Summary is rule-based today and labelled as such in the app.</p>
         <div class="project-links">
-          <a href="https://github.com/Dev-with-Haseeb/flutter-invoice-management/releases" class="project-link" target="_blank">↓ Download APK</a>
-          <a href="https://github.com/Dev-with-Haseeb/flutter-invoice-management" class="project-link ghost" target="_blank">View Source</a>
+          <span class="badge-nda">Own project — demo on real public reviews</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Driver Management System -->
+    <div class="project-card reveal">
+      <div class="project-visual pv-driver">
+        <div class="project-visual-inner">🚛</div>
+      </div>
+      <div class="project-info">
+        <div class="project-tags">
+          <span class="tag">Flutter</span>
+          <span class="tag">Firebase</span>
+          <span class="tag">Hive</span>
+          <span class="tag alt">Windows</span>
+          <span class="tag alt">Offline-First</span>
+        </div>
+        <h3>Driver Management System</h3>
+        <p>Flutter Windows app in daily operational use at a toll plaza in the UAE — drivers, vehicles and transactions, with role-based authentication, operational analytics, and offline-first Hive storage syncing to Firebase.</p>
+        <div class="project-links">
+          <span class="badge-nda">🔒 Built at Cafe de Tech</span>
         </div>
       </div>
     </div>
@@ -872,9 +913,9 @@
           <span class="tag alt">AI Chat</span>
         </div>
         <h3>Mental Wellness Platform</h3>
-        <p>A beautiful mental health app built for a real client. Features AI-assisted chat flows, guided wellness interactions, Firebase backend and a modern UI that was a core design priority. One of my best looking apps.</p>
+        <p>A mental health app with AI-assisted chat flows, guided wellness interactions, Firebase backend and a modern UI that was a core design priority. One of my best looking apps.</p>
         <div class="project-links">
-          <span class="badge-nda">🔒 Private Client Project</span>
+          <span class="badge-nda">🔒 Built at Cafe de Tech</span>
         </div>
       </div>
     </div>
@@ -888,35 +929,17 @@
         <div class="project-tags">
           <span class="tag">Flutter</span>
           <span class="tag">Firebase</span>
-          <span class="tag">Stripe</span>
           <span class="tag alt">Google Maps</span>
         </div>
         <h3>Food Delivery App</h3>
-        <p>End-to-end food delivery app with real-time order tracking via Firestore, Stripe checkout integration, Google Maps for location, and a polished ordering experience built for performance.</p>
+        <p>A large food delivery app with a strong ordering UI, real-time order tracking via Firestore, and Google Maps for location.</p>
         <div class="project-links">
           <span class="badge-nda">🔒 Private Repository</span>
         </div>
       </div>
     </div>
 
-    <!-- Accounting App -->
-    <div class="project-card reveal">
-      <div class="project-visual pv-accounting">
-        <div class="project-visual-inner">📊</div>
-      </div>
-      <div class="project-info">
-        <div class="project-tags">
-          <span class="tag">Flutter</span>
-          <span class="tag alt">Windows</span>
-          <span class="tag alt">Desktop</span>
-        </div>
-        <h3>Accounting Software</h3>
-        <p>A full Flutter desktop application built for Windows. Delivered for a UAE-based client. Demonstrates that my Flutter work goes beyond mobile — I build for desktop too with proper responsive layouts.</p>
-        <div class="project-links">
-          <span class="badge-nda">🔒 Private Client Project</span>
-        </div>
-      </div>
-    </div>
+
 
     <!-- Timer Apps -->
     <div class="project-card reveal">
@@ -932,7 +955,7 @@
         <h3>Cooking Timer Apps</h3>
         <p>Egg and steak timer apps focused purely on UI quality and smooth animations. Small scope, high polish. Built to sharpen animation skills — the kind of attention to detail that shows up in every project I build.</p>
         <div class="project-links">
-          <a href="https://github.com/Dev-with-Haseeb" class="project-link ghost" target="_blank">GitHub</a>
+          <a href="https://github.com/Dev-with-Haseeb" class="project-link ghost" target="_blank" rel="noopener">GitHub</a>
         </div>
       </div>
     </div>
@@ -982,7 +1005,6 @@
     <div class="stack-category reveal">
       <div class="stack-cat-label">Integrations</div>
       <div class="stack-items">
-        <div class="stack-item"><span class="stack-dot"></span>Stripe Payments</div>
         <div class="stack-item"><span class="stack-dot"></span>Google Maps</div>
         <div class="stack-item"><span class="stack-dot"></span>AdMob</div>
         <div class="stack-item"><span class="stack-dot"></span>Push Notifications</div>
@@ -1007,14 +1029,14 @@
   <div class="contact-inner">
     <div class="section-label">Contact</div>
     <h2 class="section-title reveal">Let's work together.</h2>
-    <p class="section-sub reveal">I'm open to remote opportunities, full-time roles, and interesting projects. If you're building something great, let's talk.</p>
+    <p class="section-sub reveal">I'm available for part-time remote contract work — fixing, maintaining and building features for Flutter apps. If your app needs a reliable pair of hands, let's talk.</p>
 
     <div class="contact-links">
-      <a href="mailto:haseebdev8@gmail.com" class="contact-link reveal">
+      <a href="mailto:hello@haseebahmed.tech" class="contact-link reveal">
         <div class="contact-link-icon">✉️</div>
         <div class="contact-link-text">
           <div class="contact-link-label">EMAIL</div>
-          <div class="contact-link-value">haseebdev8@gmail.com</div>
+          <div class="contact-link-value">hello@haseebahmed.tech</div>
         </div>
         <div class="contact-link-arrow">→</div>
       </a>
